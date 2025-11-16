@@ -1,0 +1,196 @@
+def show_menu():
+    print("==============================================================")
+    print("                   PYTHON INTERACTIVE TUTORIAL                ")
+    print("==============================================================")
+    print("Choose a topic below:")
+    print("  0 - Exit Program")
+    print("  1 - Introduction")
+    print("  2 - What is Programming?")
+    print("  3 - Python Print Syntax")
+    print("  4 - Python Comment")
+    print("  5 - Variables and Data Types")
+    print("  6 - Arithmetic Operators")
+    print("  7 - Input Function")
+    print("  8 - F-String")
+    print("  9 - Conditional Statement")
+    print(" 10 - Looping")
+    print("==============================================================\n")
+
+
+cho1 = 1
+show_menu()
+
+while cho1 != 0:
+    cho = int(input("Enter your choice (0-10): "))
+    print()
+
+    if cho == 0:
+        print("Thank you for using the Python Interactive Tutorial...")
+        break
+
+    elif cho == 1:
+        print("==============================================================")
+        print("                        INTRODUCTION                          ")
+        print("==============================================================\n")
+
+        print("Python is a high-level, general-purpose programming language. ")
+        print("It is simple, readable, and widely used by beginners and professionals alike.\n")
+
+        print("Python is commonly used for:")
+        print("    • Developing websites and software")
+        print("    • Automating tasks")
+        print("    • Data analysis")
+        print("    • Data visualization\n")
+
+        print("EXAMPLE:")
+        print("    print('Hello, Python!')  → Output: Hello, Python!\n")
+
+    elif cho == 2:
+        print("=============================================================")
+        print("                   WHAT IS PROGRAMMING?                      ")
+        print("==============================================================\n")
+
+        print("Programming is the process of giving instructions to a computer to perform tasks.")
+        print("Python is one of the most popular programming languages, created by Guido van Rossum in 1991.\n")
+
+        print("Python is widely used in many fields, such as:")
+        print("    • Web development")
+        print("    • Data science")
+        print("    • Artificial Intelligence (AI)")
+        print("    • Automation")
+        print("    • Software development\n")
+
+    elif cho == 3:
+        print("==============================================================")
+        print("                    PYTHON PRINT SYNTAX                       ")
+        print("==============================================================\n")
+
+        print("The print() function in Python is used to display text or data on the screen. 🖥️")
+        print("It shows whatever is written inside the parentheses and quotes when the program runs.")
+        print("This is one of the most common ways to provide output in Python.\n")
+
+        print("EXAMPLE:")
+        print("    print('Hello, Python!')  → Output: Hello, Python!\n")
+        # Interactive example
+        user_text = input("Try it yourself! Type a message to print: ")
+        print("Output:", user_text, "\n")
+
+    elif cho == 4:
+        print("=============================================================")
+        print("                        PYTHON COMMENT                       ")
+        print("=============================================================\n")
+
+        print("Comments in Python are notes you can add to your code. ")
+        print("They help you or others understand what your code does.")
+        print("Python ignores comments when running the program, so they won't affect the output.\n")
+
+        print("How to write a comment:")
+        print("    • Start the line with a '#' symbol.")
+        print("    • Everything after '#' is considered a comment and won't run.\n")
+
+        print("EXAMPLE:")
+        print("    # This line is a comment")
+        print("    print('Hello, Python!')  → Output: Hello, Python!\n")
+
+    elif cho == 5:
+        print("==============================================================")
+        print("                 VARIABLES AND DATA TYPES                     ")
+        print("==============================================================\n")
+
+        print("A variable is a name that stores data that can be used and manipulated in a program.")
+        print("Think of it as a container box that holds a value.\n")
+
+        print("EXAMPLE:")
+        print("    a, b, c, name, age\n")
+
+        print("VARIABLE NAMING RULES:")
+        print("A variable can have a short name (like x and y) or a more descriptive name")
+        print("(age, carname, total_volume).\n")
+
+        print("A variable name can only contain alpha-numeric characters and underscores")
+        print("(A-z, 0-9, and _)\n")
+
+        print("GOOD:")
+        print("    name  AGE  bread  spam23  _speed\n")
+
+        print("BAD:")
+        print("    1name  #bread  var.12  15\n")
+
+        print("DIFFERENT (case sensitive):")
+        print("    name  Name  NAME\n")
+
+    elif cho == 6:
+        print("==============================================================")
+        print("                  ARITHMETIC OPERATORS                        ")
+        print("===============================================================\n")
+
+        print("Operators are used to perform operations on variables and values.")
+        print("Arithmetic operators are used with numeric values to perform")
+        print("common mathematical operations.\n")
+
+        print(f"{'Operator':<12}{'Name':<20}{'Example':<15}{'Result'}")
+        print("-" * 55)
+
+        print(f"{'+':<12}{'Addition':<20}{'5 + 3':<15}{5 + 3}")
+        print(f"{'-':<12}{'Subtraction':<20}{'5 - 3':<15}{5 - 3}")
+        print(f"{'*':<12}{'Multiplication':<20}{'5 * 3':<15}{5 * 3}")
+        print(f"{'/':<12}{'Division':<20}{'5 / 2':<15}{5 / 2}")
+        print(f"{'//':<12}{'Floor Division':<20}{'5 // 2':<15}{5 // 2}")
+        print(f"{'%':<12}{'Modulus':<20}{'5 % 2':<15}{5 % 2}")
+        print(f"{'*':<12}{'Exponentiation':<20}{'5 * 2':<15}{5 ** 2}\n")
+        # Interactive example
+        a = int(input("Enter first number: "))
+        b = int(input("Enter second number: "))
+        print(f"{a} + {b} =", a + b)
+        print(f"{a} - {b} =", a - b)
+        print(f"{a} * {b} =", a * b)
+        print(f"{a} / {b} =", a / b)
+        print(f"{a} // {b} =", a // b)
+        print(f"{a} % {b} =", a % b)
+        print(f"{a} ** {b} =", a ** b, "\n")
+
+    elif cho == 7:
+        print("==============================================================")
+        print("                     INPUT FUNCTION                           ")
+        print("==============================================================\n")
+
+        # Interactive example
+        name = input("Enter your name: ")
+        age = int(input("Enter your age: "))
+        print("Hello", name, "! You are", age, "years old.\n")
+
+    elif cho == 8:
+        print("==============================================================")
+        print("                       F-STRING                               ")
+        print("==============================================================\n")
+
+        # Interactive example
+        name = input("Enter your name: ")
+        age = int(input("Enter your age: "))
+        print(f"My name is {name} and I am {age} years old.\n")
+
+    elif cho == 9:
+        print("==============================================================")
+        print("                   CONDITIONAL STATEMENT                      ")
+        print("==============================================================\n")
+
+        # Interactive example
+        age = int(input("Enter your age: "))
+        if age >= 18:
+            print("You are eligible to vote.\n")
+        else:
+            print("You are not eligible to vote.\n")
+
+    elif cho == 10:
+        print("==============================================================")
+        print("                          LOOPING                             ")
+        print("==============================================================\n")
+
+        # Interactive example
+        n = int(input("Enter a number to loop from 1 to that number: "))
+        for i in range(1, n + 1):
+            print("This is loop number", i)
+        print()
+
+    else:
+        print("Invalid choice. Please enter a number from 0 to 10.\n")
